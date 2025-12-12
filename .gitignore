@@ -1,0 +1,26 @@
+# 忽略 swagger 文档文件
+# swagger-doc.json
+
+# 忽略依赖目录（例如 Node.js 的 node_modules）
+node_modules/
+
+# 忽略构建输出目录（例如 Vue CLI 默认的 dist 目录）
+dist/
+build/
+
+# 忽略本地环境变量文件（通常包含敏感配置）
+.env
+.env.local
+.env.*.local
+
+# 忽略日志文件
+*.log
+npm-debug.log*
+
+# 忽略操作系统自动生成的文件
+.DS_Store（Mac）
+Thumbs.db（Windows）
+
+# 忽略 IDE 配置文件（如果团队不使用统一的配置）
+.vscode/
+.idea/

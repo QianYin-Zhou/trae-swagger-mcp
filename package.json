@@ -1,0 +1,21 @@
+{
+  "name": "trae-swagger-mcp",
+  "version": "1.0.0",
+  "description": "trae-swagger-mcp 是一款基于 Trae IDE 的 MCP 工具，专为解析和处理接口文档而设计",
+  "type": "module",
+  "main": "swagger-reader.js",
+  "scripts": {
+    "test": "node swagger-reader-test.js",
+    "start:reader": "node swagger-reader.js",
+    "start:server": "node swagger-server.js"
+  },
+  "keywords": [],
+  "author": "cissy <2405071403@qq.com>",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "express-basic-auth": "^1.2.1",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.25.76"
+  }
+}
